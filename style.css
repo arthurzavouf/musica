@@ -1,0 +1,103 @@
+body{
+background-color: rgb(212, 164, 90);
+display: flex;
+padding: 10px;
+}
+header{
+
+
+
+}
+#inicio img{
+
+
+
+}
+#planodefundo img{
+
+width: 1000px;
+height: 550px;  
+
+}
+h2{
+
+padding: 5px;
+text-align: center;
+
+}
+section{
+    background-color: rgb(145, 124, 98);
+    border-radius: 10px;
+
+
+}
+#letra{
+margin: 20px;
+padding: 10px;
+
+}
+p{
+    padding: 10px;
+    margin: 10px;
+    text-decoration-color: black;
+    text-align: left;
+}
+h2{
+    font-size: xx-large;
+    text-align: center;
+    font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+
+}
+article{
+    padding: 20px;
+    justify-content: center;
+    background-color: rgb(63, 117, 87);
+    border-radius: 10px;
+     margin: 10px;
+    text-align: center;
+    height: 500px;
+
+
+
+
+}
+button{
+margin: 12px;
+border-radius: 10px; 
+
+
+
+}
+#botao{
+    padding: 20px;
+    background-color: #000000;
+    color: rgb(81, 150, 121);
+    border: none;
+    border-radius: 10px;
+    font-size: medium;
+
+}#botao a {
+  color: rgb(255, 255, 255);
+  text-decoration: none;font-family: Arial, Helvetica, sans-serif;
+
+
+
+}#botao:hover {
+  background-color: #852424;
+}
+
+
+#fundolink{
+background-color: rgb(188, 219, 186);
+border-radius: 5px;
+font-size: large;
+font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;}
+#espaco{
+    margin: 10px;
+    padding: 15px;
+    background-color: rgb(145, 124, 98);
+    border-radius: 10px;
+    height: 300px;
+    margin-top: 20px;
+
+}
